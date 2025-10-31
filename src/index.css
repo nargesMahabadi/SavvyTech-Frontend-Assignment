@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors;
+}
+
+.rmdp-container {
+  width: 100% !important;
+}
+
+.rmdp-container input {
+  width: 100% !important;
+}
+
+@keyframes blink {
+
+  0%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+
+  25%,
+  75% {
+    opacity: 0;
+  }
+}
+
+.animate-blink {
+  animation: blink 1s step-start infinite;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 6px;
+  border: 3px solid #f0f0f0;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+.dark::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.dark::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border: 3px solid #1e1e1e;
+}
+
+.dark::-webkit-scrollbar-thumb:hover {
+  background-color: #888;
+}
+
+
+/* .dark-calendar */
+.dark-calendar .rmdp-container,
+.dark-calendar .rmdp-wrapper.rmdp-shadow,
+.dark-calendar .rmdp-ep-arrow:after {
+  background-color: #332628;
+  color: white;
+}
+
+.dark-calendar .rmdp-day,
+.dark-calendar .rmdp-week-day,
+.dark-calendar .rmdp-header-values {
+  color: white
+}
+
+
+.rmdp-day.rmdp-selected span:not(.highlight) {
+  background-color: #007595 !important;
+  box-shadow: 0 0 3px #556c72;
+}
+
+@media (hover: hover) {
+  .rmdp-day:not(.rmdp-disabled, .rmdp-day-hidden) span:hover {
+    background-color: #4e7884 !important;
+  }
+}
+
+.rmdp-week-day {
+  color: #009fcb !important;
+}
+
+.rmdp-day.rmdp-today span {
+  background-color: #009fcb !important;
+}
+
+.rmdp-arrow-container:hover {
+  background-color: #007595 !important;
+}
+
+.rmdp-arrow-container:hover .rmdp-arrow {
+  border-color: #ffffff !important;
+}
+
+.rmdp-arrow {
+  border-color: #007595 !important;
+}
+
+
+/* input */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #171717 inset !important;
+  -webkit-text-fill-color: #f3f4f6 !important;
+}
+
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #171717 inset !important;
+  -webkit-text-fill-color: #f3f4f6 !important;
+}
